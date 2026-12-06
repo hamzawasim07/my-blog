@@ -49,3 +49,5 @@ Teachers play an essential role in shaping future professionals, researchers, en
 Mr. Yaseen Ahmed Meenai's academic journey offers an opportunity to reflect on the importance of teaching, research, and lifelong learning. His association with IBA Karachi and his interests in Statistics and related academic disciplines highlight the value of knowledge that combines analytical thinking with an understanding of human development.
 
 Ultimately, education is about much more than examinations and grades. It is about developing minds, encouraging curiosity, and preparing people to face the challenges of the future. That is the enduring significance of a dedicated educator.
+
+*By Hamza Wasim*
